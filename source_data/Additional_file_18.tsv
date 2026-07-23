@@ -1,0 +1,3 @@
+proxy	covariates	event_time	att	se	ci_low	ci_high	cohort_group
+Baseline ADL limitations >=2 (harmonized adl_some_diff)	none	2	-0.0348604639467398	0.0277165298205872	-0.0891848623950906	0.019463934501611	Adoption mapped to first observed treated wave: 2018
+Baseline ADL+IADL limitations >=2 (harmonized adl_some_diff+iadl_some_diff)	age only	2	0.0251322179060351	0.069383418992064	-0.11085928331841	0.161123719130481	Adoption mapped to first observed treated wave: 2018

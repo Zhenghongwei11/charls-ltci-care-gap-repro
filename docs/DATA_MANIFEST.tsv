@@ -1,0 +1,4 @@
+dataset_id	name	access	type	source_url	notes
+CHARLS	China Health and Retirement Longitudinal Study	registered access required	survey microdata	https://charls.charlsdata.com/	Individual-level CHARLS microdata are not redistributed here. Qualified users can obtain files through the official portal.
+Harmonized_CHARLS	Gateway to Global Aging Data: Harmonized CHARLS	public download; registration may apply	harmonization resources	https://g2aging.org/	Harmonized codebooks and resources support cross-wave variable checks.
+Local_LTCI_policy_texts	Local LTCI policy documents	public web sources or archived copies	policy texts	source_data/Additional_file_13.tsv	Policy source URLs and source-type notes are listed in the policy registry.

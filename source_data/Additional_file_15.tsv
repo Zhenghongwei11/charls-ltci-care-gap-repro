@@ -1,0 +1,4 @@
+contrast	estimate	se	ci_low	ci_high	z	pvalue	model_notes
+post2020_x_early_treated_hcbs0	0.0325390525623476	0.0139050231704017	0.00528520714836033	0.0597928979763349	2.34009337227215	0.0192789193127478	City FE + wave FE; clustered by city; sample = early-adopter treated cities + never-treated controls; 2015 vs 2020
+post2020_x_early_treated_hcbs1	0.0140949692874073	0.0177347484677099	-0.0206651377093041	0.0488550762841187	0.794765672209583	0.426749822856475	City FE + wave FE; clustered by city; sample = early-adopter treated cities + never-treated controls; 2015 vs 2020
+difference_hcbs0_minus_hcbs1	0.0184440832749403	0.0216564126268673	-0.0240024854737196	0.0608906520236002	0.851668445403476	0.394398138908388	Formal effect-modifier test using full clustered covariance of interaction terms

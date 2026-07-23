@@ -1,0 +1,12 @@
+outcome	cohort_group	n_treated_ids	event_time	att	se	ci_low	ci_high
+any_paid_or_community_home_care_need	Adoption mapped to first observed treated wave: 2018	1100	-5	-0.00909814877830143	0.015411071236387	-0.0393038484016199	0.0211075508450171
+any_paid_or_community_home_care_need	Adoption mapped to first observed treated wave: 2018	1100	-3	0.0073789287752975	0.0125204876579769	-0.0171612270343372	0.0319190845849322
+any_paid_or_community_home_care_need	Adoption mapped to first observed treated wave: 2018	1100	0	0.00550664265115373	0.0112689084417859	-0.0165804178947467	0.0275937031970542
+any_paid_or_community_home_care_need	Adoption mapped to first observed treated wave: 2018	1100	2	-0.00238216525902311	0.00545566311680233	-0.0130752649679557	0.00831093444990945
+any_formal_care_need	Adoption mapped to first observed treated wave: 2018	1058	-3	-0.00166908608863024	0.00514864626626932	-0.0117604327705181	0.00842226059325764
+any_formal_care_need	Adoption mapped to first observed treated wave: 2018	1058	0	0.00583611842125948	0.00573271021331039	-0.00539999359682889	0.0170722304393479
+any_formal_care_need	Adoption mapped to first observed treated wave: 2018	1058	2	0.00506499650636244	0.00582339633270557	-0.00634886030574047	0.0164788533184654
+any_formal_or_community_care_need	Adoption mapped to first observed treated wave: 2018	1100	-5	-0.0116299548571427	0.0161893176404634	-0.0433610174324509	0.0201011077181656
+any_formal_or_community_care_need	Adoption mapped to first observed treated wave: 2018	1100	-3	0.00602653288661137	0.0136134970326506	-0.0206559212973838	0.0327089870706065
+any_formal_or_community_care_need	Adoption mapped to first observed treated wave: 2018	1100	0	0.0117428349221965	0.0125737557160189	-0.0129017262812005	0.0363873961255934
+any_formal_or_community_care_need	Adoption mapped to first observed treated wave: 2018	1100	2	0.00234896622213375	0.00786868261378747	-0.0130736517008897	0.0177715841451572

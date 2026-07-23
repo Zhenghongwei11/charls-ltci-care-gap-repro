@@ -1,0 +1,19 @@
+covset	cohort_group	event_time	att	se	ci_low	ci_high	error
+Main: Age+Sex+Edu+Hukou	Adoption mapped to first observed treated wave: 2018	-5	-0.00285885451693592	0.0111999384333292	-0.0248107338462611	0.0190930248123893	
+Main: Age+Sex+Edu+Hukou	Adoption mapped to first observed treated wave: 2018	-3	0.00446381802521524	0.0113799300913122	-0.0178408449537567	0.0267684810041872	
+Main: Age+Sex+Edu+Hukou	Adoption mapped to first observed treated wave: 2018	0	-0.00252532316618247	0.0121731571558818	-0.0263847111917108	0.0213340648593458	
+Main: Age+Sex+Edu+Hukou	Adoption mapped to first observed treated wave: 2018	2	0.0232555472457022	0.0113168547738922	0.00107451188887352	0.0454365826025308	
+Sensitivity: +Marital	Adoption mapped to first observed treated wave: 2018	-5	-0.00228067706514572	0.011019594434906	-0.0238790821575614	0.01931772802727	
+Sensitivity: +Marital	Adoption mapped to first observed treated wave: 2018	-3	0.00363500900077285	0.0113090933918886	-0.0185308140473288	0.0258008320488745	
+Sensitivity: +Marital	Adoption mapped to first observed treated wave: 2018	0	-0.00214866998334767	0.0126167636066688	-0.0268775266524185	0.0225801866857232	
+Sensitivity: +Marital	Adoption mapped to first observed treated wave: 2018	2	0.0232967984856714	0.0116314317923035	0.000499192172756589	0.0460944047985863	
+Sensitivity: +Rural	Adoption mapped to first observed treated wave: 2018						subscript out of bounds
+Main: Age+Sex+Edu+Hukou	Adoption mapped to first observed treated wave: 2020	-7	0.0115380772107324	0.00687426707480175	-0.00193548625587908	0.0250116406773438	
+Main: Age+Sex+Edu+Hukou	Adoption mapped to first observed treated wave: 2020	-5	0.0479004199648103	0.00532886801564337	0.0374558386541493	0.0583450012754713	
+Main: Age+Sex+Edu+Hukou	Adoption mapped to first observed treated wave: 2020	-2	-0.0105192496656245	0.00607381782223323	-0.0224239325972016	0.00138543326595263	
+Main: Age+Sex+Edu+Hukou	Adoption mapped to first observed treated wave: 2020	0	-0.0618684835196328	0.00511785127872005	-0.0718994720259241	-0.0518374950133415	
+Sensitivity: +Marital	Adoption mapped to first observed treated wave: 2020	-7	0.00944648783166909	0.00635648269951005	-0.0030122182593706	0.0219051939227088	
+Sensitivity: +Marital	Adoption mapped to first observed treated wave: 2020	-5	0.0472181192466355	0.00588926531711726	0.0356751592250857	0.0587610792681853	
+Sensitivity: +Marital	Adoption mapped to first observed treated wave: 2020	-2	-0.00977057039842551	0.00563827412999946	-0.0208215876932245	0.00128044689637343	
+Sensitivity: +Marital	Adoption mapped to first observed treated wave: 2020	0	-0.0598890178651682	0.00501270662442002	-0.0697139228490314	-0.0500641128813049	
+Sensitivity: +Rural	Adoption mapped to first observed treated wave: 2020						subscript out of bounds

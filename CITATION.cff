@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility package, please cite it."
+title: "CHARLS LTCI care-gap analysis reproducibility package"
+type: software
+version: 1.0.0
+date-released: 2026-07-23
+authors:
+  - family-names: Zheng
+    given-names: Hongwei
+  - family-names: Chen
+    given-names: Wanping
+contact:
+  - email: 2004006@qzmc.edu.cn
+license: MIT

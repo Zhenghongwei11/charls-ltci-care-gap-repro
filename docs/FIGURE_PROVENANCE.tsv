@@ -1,0 +1,5 @@
+figure_id	description	reproduction_script	source_data	generated_output
+Figure 1	Event-study estimates for the severe care-gap proxy; primary specification excludes partial pilots.	scripts/reproduce_figures.py	source_data/Additional_file_02.tsv	outputs/figures/Figure_1.png
+Figure 2	Care structure composition among respondents with care needs across CHARLS waves.	scripts/reproduce_figures.py	source_data/Additional_file_06.tsv	outputs/figures/Figure_2.png
+Figure 3	Event-study heterogeneity by explicit in-kind HCBS home-visit inclusion.	scripts/reproduce_figures.py	source_data/Additional_file_03.tsv	outputs/figures/Figure_3.png
+Figure 4	Care-receipt pathway event-study estimates for five pathway outcomes.	scripts/reproduce_figures.py	source_data/Additional_file_04.tsv; source_data/Additional_file_05.tsv	outputs/figures/Figure_4.png

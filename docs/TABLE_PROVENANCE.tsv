@@ -1,0 +1,12 @@
+table_id	description	reproduction_script	source_data	generated_output
+Table 1	Wave-specific profile of the primary analytic sample.	scripts/export_tables.py	source_data/Table_1.tsv	supplementary_tables/SUPPLEMENTARY_TABLES.xlsx
+Table S1	Sensitivity analyses using alternative covariate sets.	scripts/export_tables.py	source_data/Additional_file_08.tsv	supplementary_tables/SUPPLEMENTARY_TABLES.xlsx
+Table S2	Alternative estimator event-study estimates.	scripts/export_tables.py	source_data/Additional_file_10.tsv	supplementary_tables/SUPPLEMENTARY_TABLES.xlsx
+Table S3	Time placebo estimates.	scripts/export_tables.py	source_data/Additional_file_11.tsv	supplementary_tables/SUPPLEMENTARY_TABLES.xlsx
+Table S4	Negative-control outcome estimates.	scripts/export_tables.py	source_data/Additional_file_12.tsv	supplementary_tables/SUPPLEMENTARY_TABLES.xlsx
+Table S5	Local LTCI policy-document registry.	scripts/export_tables.py	source_data/Additional_file_13.tsv	supplementary_tables/SUPPLEMENTARY_TABLES.xlsx
+Table S6	Design, timing, and subgroup-contrast robustness checks.	scripts/export_tables.py	source_data/Additional_file_14.tsv	supplementary_tables/SUPPLEMENTARY_TABLES.xlsx
+Table S7	Formal interaction test for HCBS effect modification.	scripts/export_tables.py	source_data/Additional_file_15.tsv	supplementary_tables/SUPPLEMENTARY_TABLES.xlsx
+Table S8	Treatment-cohort registry and analytic city pool.	scripts/export_tables.py	source_data/Additional_file_16.tsv	supplementary_tables/SUPPLEMENTARY_TABLES.xlsx
+Table S9	Decomposition into need prevalence and care-gap channels.	scripts/export_tables.py	source_data/Additional_file_17.tsv	supplementary_tables/SUPPLEMENTARY_TABLES.xlsx
+Table S10	High-need and eligibility-proxy sensitivity analyses.	scripts/export_tables.py	source_data/Additional_file_18.tsv	supplementary_tables/SUPPLEMENTARY_TABLES.xlsx

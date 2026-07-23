@@ -1,0 +1,9 @@
+outcome	cohort_group	event_time	att	se	ci_low	ci_high	error
+NC outcome: hukou type (agricultural=1)	Adoption mapped to first observed treated wave: 2018	-5	-0.00756809890020691	0.0220562176596557	-0.050798285513132	0.0356620877127182	
+NC outcome: hukou type (agricultural=1)	Adoption mapped to first observed treated wave: 2018	-3	0.00905364673384287	0.0075434288640165	-0.00573147383962947	0.0238387673073152	
+NC outcome: hukou type (agricultural=1)	Adoption mapped to first observed treated wave: 2018	0	0.0105267407973076	0.00765938364722858	-0.00448565115126046	0.0255391327458756	
+NC outcome: hukou type (agricultural=1)	Adoption mapped to first observed treated wave: 2018	2	0.0327965877605922	0.0191682467085726	-0.00477317578821009	0.0703663513093946	
+NC outcome: rural indicator	Adoption mapped to first observed treated wave: 2018	-5	0.000570167687683202	0.0179906601456222	-0.0346915261977363	0.0358318615731027	
+NC outcome: rural indicator	Adoption mapped to first observed treated wave: 2018	-3	0.00100319234885795	0.00645335709581287	-0.0116453875589353	0.0136517722566512	
+NC outcome: rural indicator	Adoption mapped to first observed treated wave: 2018	0	0.01035797648147	0.00343445501472402	0.00362644465261089	0.017089508310329	
+NC outcome: rural indicator	Adoption mapped to first observed treated wave: 2018	2	0.0140532599814197	0.00527906191902993	0.00370629862012104	0.0244002213427184	

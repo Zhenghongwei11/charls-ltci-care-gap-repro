@@ -1,0 +1,13 @@
+event_time	att	se	ci_low	ci_high	outcome	cohort_group	exclude_partial
+-5	-0.0413120938923602	0.0201138488244312	-0.0807352375882452	-0.00188895019647506	need_prevalence (any ADL/IADL difficulty proxy; full 60+ sample)	Adoption mapped to first observed treated wave: 2018	TRUE
+-3	0.0259179548929706	0.0192138562126087	-0.0117412032837424	0.0635771130696836	need_prevalence (any ADL/IADL difficulty proxy; full 60+ sample)	Adoption mapped to first observed treated wave: 2018	TRUE
+0	-0.00317431333788019	0.0159593323123581	-0.034454604670102	0.0281059779943416	need_prevalence (any ADL/IADL difficulty proxy; full 60+ sample)	Adoption mapped to first observed treated wave: 2018	TRUE
+2	0.0340925892858165	0.0170719628393919	0.000631542120608404	0.0675536364510245	need_prevalence (any ADL/IADL difficulty proxy; full 60+ sample)	Adoption mapped to first observed treated wave: 2018	TRUE
+-5	0.0582540581389374	0.0496923667662013	-0.0391429807228172	0.155651097000692	unmet_given_need (severe care-gap proxy among those with care needs)	Adoption mapped to first observed treated wave: 2018	TRUE
+-3	-0.00899745068877281	0.0263142995142181	-0.0605734777366403	0.0425785763590947	unmet_given_need (severe care-gap proxy among those with care needs)	Adoption mapped to first observed treated wave: 2018	TRUE
+0	-0.00954492912613462	0.0375643277961281	-0.0831710116065457	0.0640811533542764	unmet_given_need (severe care-gap proxy among those with care needs)	Adoption mapped to first observed treated wave: 2018	TRUE
+2	0.0488022401880511	0.0368262076594701	-0.0233771268245103	0.120981607200613	unmet_given_need (severe care-gap proxy among those with care needs)	Adoption mapped to first observed treated wave: 2018	TRUE
+-5	0.0241505610346641	0.0521951252976354	-0.0781518845487012	0.126453006618029	any_help_given_need (help receipt among those with care needs)	Adoption mapped to first observed treated wave: 2018	TRUE
+-3	0.00664834447105885	0.0297311631681656	-0.0516247353385456	0.0649214242806633	any_help_given_need (help receipt among those with care needs)	Adoption mapped to first observed treated wave: 2018	TRUE
+0	0.0111380873525402	0.0370789647510676	-0.0615366835595523	0.0838128582646327	any_help_given_need (help receipt among those with care needs)	Adoption mapped to first observed treated wave: 2018	TRUE
+2	-0.0472581786292181	0.0286226186510729	-0.103358511185321	0.00884215392688478	any_help_given_need (help receipt among those with care needs)	Adoption mapped to first observed treated wave: 2018	TRUE

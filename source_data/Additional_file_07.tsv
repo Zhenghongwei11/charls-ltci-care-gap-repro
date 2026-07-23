@@ -1,0 +1,15 @@
+section	group_name	group_value	n	need_care_rate	unmet_proxy_rate_all	unmet_any_rate_all	unmet_proxy_rate_need	unmet_any_rate_need	metric	value
+summary	overall	all	10654	0.255593156608385	0.0388230870464373	0.0848843767625494	0.151894078705406	0.332107392423685		
+summary	ever_treated	0	8717	0.256604640477831	0.0371008499885137	0.0830461750516885	0.144583706356312	0.323634735899731		
+summary	ever_treated	1	1937	0.251035196687371	0.046583850931677	0.093167701863354	0.185567010309278	0.371134020618557		
+summary	treated_now	0	8717	0.256604640477831	0.0371008499885137	0.0830461750516885	0.144583706356312	0.323634735899731		
+summary	treated_now	1	1937	0.251035196687371	0.046583850931677	0.093167701863354	0.185567010309278	0.371134020618557		
+confusion_need_only									n_need	2735
+confusion_need_only									tp	413
+confusion_need_only									fp	0
+confusion_need_only									fn	490
+confusion_need_only									tn	1816
+confusion_need_only									sensitivity	0.457364341085271
+confusion_need_only									specificity	1
+confusion_need_only									ppv	1
+confusion_need_only									npv	0.787510841283608

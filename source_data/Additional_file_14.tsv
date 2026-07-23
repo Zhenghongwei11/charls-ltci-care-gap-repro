@@ -1,0 +1,8 @@
+analysis_block	contrast	estimate	se	ci_low	ci_high	z	pvalue	notes
+partial_pilot_sensitivity	main_excluding_partial_pilots	0.0232555472457022	0.0113168547738922	0.0010745118888735	0.0454365826025308			Early-adopter cohort, event time +2
+partial_pilot_sensitivity	including_partial_pilots	0.0217732478953193	0.0064120835978165	0.0092055640435989	0.0343409317470397			Early-adopter cohort, event time +2
+partial_pilot_sensitivity	difference_excluding_minus_including	0.0014822993503828992	0.013007152572287066	-0.02401171969129975	0.02697631839206555	0.11396032622397881	0.9092692435811056	Conservative contrast using independent-SE approximation
+hcbs_effect_modification	hcbs_explicit_0	0.0367130211404439	0.011370343146235	0.0144271485738234	0.0589988937070645			Early-adopter cohort, event time +2
+hcbs_effect_modification	hcbs_explicit_1	0.0125924217711094	0.0170553438007391	-0.0208360520783392	0.0460208956205581			Early-adopter cohort, event time +2
+hcbs_effect_modification	difference_hcbs0_minus_hcbs1	0.0241205993693345	0.020498035404022088	-0.01605555002254879	0.0642967487612178	1.1767273738146438	0.23930433833371367	Formal effect-modifier contrast (conservative independent-SE approximation)
+late2020_city_exclusion	excluding_beijing_tianjin	0.0235436566549284	0.0121622360055297	-0.0002943259159097	0.0473816392257666			Primary specification after removing cities with disputed late-2020 operational timing from the city pool
